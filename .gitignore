@@ -41,3 +41,20 @@ out/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Non-week course materials
+Bài\ tập\ lý\ thuyết/
+Lecture\ book/
+Slide/
+Tài\ liệu\ tham\ khảo/
+đề/
+
+# Old chapter folders (practical)
+Bài\ tập\ thực\ hành/Chương\ 1/
+Bài\ tập\ thực\ hành/Chương\ 2/
+Bài\ tập\ thực\ hành/Chương\ 3/
+Bài\ tập\ thực\ hành/Chương\ 4\ 
+
+# Office documents
+*.docx
+~$*.docx
