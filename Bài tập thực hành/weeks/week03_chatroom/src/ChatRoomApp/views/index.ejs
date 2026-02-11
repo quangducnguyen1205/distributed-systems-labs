@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatRoom - Distributed Systems Lab</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💬 Real-Time Chat Room</h1>
+            <p class="subtitle">Distributed Systems - Chapter 2 Lab</p>
+            <div class="user-info">
+                <span id="user-count">👥 Users online: 0</span>
+            </div>
+        </div>
+
+        <div class="username-section">
+            <input type="text" id="username-input" placeholder="Enter your username" maxlength="20">
+            <button id="set-username-btn">Set Username</button>
+            <span id="current-username">Anonymous</span>
+        </div>
+
+        <div class="chat-container">
+            <div id="messages" class="messages">
+                <div class="system-message">Welcome! Enter your username to start chatting.</div>
+            </div>
+            
+            <div id="typing-indicator" class="typing-indicator"></div>
+
+            <div class="input-section">
+                <input type="text" id="message-input" placeholder="Type your message..." disabled>
+                <button id="send-btn" disabled>Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/chat.js"></script>
+</body>
+</html>
