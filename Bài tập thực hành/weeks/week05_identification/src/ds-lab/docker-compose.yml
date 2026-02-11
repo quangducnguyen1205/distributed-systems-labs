@@ -1,0 +1,43 @@
+services:
+  ns1:
+    image: ubuntu:18.04
+    container_name: ns1
+    hostname: ns1
+    command: ["bash", "-lc", "sleep infinity"]
+    networks:
+      dsnet:
+        ipv4_address: 192.168.1.20
+
+  ns2:
+    image: ubuntu:18.04
+    container_name: ns2
+    hostname: ns2
+    command: ["bash", "-lc", "sleep infinity"]
+    networks:
+      dsnet:
+        ipv4_address: 192.168.1.21
+
+  host1:
+    image: ubuntu:18.04
+    container_name: host1
+    hostname: host1
+    command: ["bash", "-lc", "sleep infinity"]
+    networks:
+      dsnet:
+        ipv4_address: 192.168.1.100
+
+  host2:
+    image: ubuntu:18.04
+    container_name: host2
+    hostname: host2
+    command: ["bash", "-lc", "sleep infinity"]
+    networks:
+      dsnet:
+        ipv4_address: 192.168.1.101
+
+networks:
+  dsnet:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 192.168.1.0/24
